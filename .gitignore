@@ -1,0 +1,15 @@
+.DS_Store
+.venv_hf_downloader/
+__pycache__/
+models/
+logs/
+output/
+github_models/
+README_Qwen_Image_Edit_Downloader.md
+requirements-hf-downloader.txt
+scripts/
+毕业研究生登记表_填写模板.md
+毕业研究生登记表_已填写.pdf
+*.log
+*.pid
+*.exit
